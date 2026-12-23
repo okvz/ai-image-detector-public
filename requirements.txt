@@ -1,0 +1,9 @@
+# 論文付録 A 記載のローカル推論・評価検証済みバージョン
+tensorflow==2.21.0
+keras==3.15.1
+numpy==2.5.4
+pillow==13.0.0
+opencv-python==5.0.0.93
+matplotlib==3.11.2
+scikit-learn==1.9.1
+scipy==1.18.1

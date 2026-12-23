@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+venv_check/
+*.egg-info/
+
+# Datasets & local outputs (do not redistribute external datasets)
+Dataset/
+Test_data/
+datasets/
+runs/
+outputs/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

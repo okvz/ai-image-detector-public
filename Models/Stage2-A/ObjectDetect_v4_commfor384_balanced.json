@@ -1,0 +1,7 @@
+{
+  "class_names": [
+    "fake",
+    "real"
+  ],
+  "image_size": 384
+}

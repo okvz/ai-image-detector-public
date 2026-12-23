@@ -1,0 +1,32 @@
+{
+  "model_file": "ObjectDetect_v4_commfor384_balanced.keras",
+  "sha256": "1363988c8303ba57119be4ef390a17aba83478b6c9ca88e74516a7799d2a1350",
+  "size_mib": 83.73,
+  "backbone": "OwensLab/commfor-model-384 (ViT-S/16, MIT, 384x384)",
+  "head": "L2-regularized LogisticRegression (C=0.002) on [cf384_logit, cf384_emb(384)]",
+  "calibration": "Median of 4-fold clean-view Generator-Holdout OOF EER thresholds",
+  "fold_clean_eer_thresholds": {
+    "BigGAN": -0.08999999999999986,
+    "VQDM": -0.71,
+    "Midjourney": -3.0,
+    "SDv15": 0.14000000000000012
+  },
+  "t_median": -0.3999999999999999,
+  "train_sources": [
+    "BigGAN",
+    "VQDM",
+    "Midjourney",
+    "SDv15",
+    "coco_real",
+    "imagenet_train_real"
+  ],
+  "excluded_test_generators": [
+    "ADM",
+    "glide"
+  ],
+  "class_names": [
+    "fake",
+    "real"
+  ],
+  "image_size": 384
+}

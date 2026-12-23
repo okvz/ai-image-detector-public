@@ -1,0 +1,6 @@
+{
+  "method": "resize",
+  "class_names": ["object", "human"],
+  "scale": 0.00392156862745098,
+  "threshold": 0.5
+}

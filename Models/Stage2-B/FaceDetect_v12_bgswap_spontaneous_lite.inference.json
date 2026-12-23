@@ -1,0 +1,9 @@
+{
+  "method": "center_256",
+  "class_names": [
+    "real",
+    "fake"
+  ],
+  "scale": 1.0,
+  "threshold": 0.5
+}
